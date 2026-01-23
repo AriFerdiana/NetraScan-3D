@@ -1,0 +1,462 @@
+/* 3D Scanner Control Center - Professional Dashboard Theme */
+
+/* ===== RESET & BASE STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Color Palette - Cyberpunk/Industrial Clean */
+    --primary: #2563eb;
+    --primary-light: #3b82f6;
+    --primary-dark: #1d4ed8;
+    --secondary: #64748b;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --error: #ef4444;
+    --info: #3b82f6;
+    
+    /* Background Colors */
+    --bg-dark: #0f172a;       /* Main Background */
+    --bg-card: #1e293b;       /* Card Background */
+    --bg-hover: #334155;
+    --bg-light: #f8fafc;
+    
+    /* Border Colors */
+    --border: #334155;
+    --border-light: #e2e8f0;
+    
+    /* Text Colors */
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --text-dark: #1e293b;
+    
+    /* Shadows & Radius */
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+    --radius: 8px;
+    --radius-sm: 6px;
+    
+    /* Transitions */
+    --transition: all 0.2s ease;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    line-height: 1.5;
+    min-height: 100vh;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: rgba(15, 23, 42, 0.95);
+    border-bottom: 1px solid var(--border);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--primary), #4f46e5);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-icon i { font-size: 1rem; color: white; }
+
+.logo-text h1 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.logo-text p {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Connection Status */
+.connection-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.75rem;
+    background-color: rgba(30, 41, 59, 0.5);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+}
+
+.status-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--error);
+    box-shadow: 0 0 5px var(--error);
+}
+
+.status-indicator.connected {
+    background-color: var(--success);
+    box-shadow: 0 0 5px var(--success);
+}
+
+.status-text {
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* ===== DASHBOARD GRID LAYOUT ===== */
+.dashboard-container {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 1rem;
+    padding: 1rem;
+    max-width: 1800px;
+    margin: 0 auto;
+    width: 100%;
+    height: calc(100vh - 70px); /* Fill remaining height */
+}
+
+/* --- TOP ROW: VISUAL STAGE --- */
+.visual-stage {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Split 50/50 */
+    gap: 1rem;
+    min-height: 400px;
+    height: 55vh; /* Takes up 55% of screen height */
+}
+
+/* --- BOTTOM ROW: CONTROL DECK --- */
+.control-deck {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr 1fr; /* 4 Columns */
+    gap: 1rem;
+    height: 100%;
+}
+
+/* ===== CARDS & SECTIONS ===== */
+.section {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.section-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.section-title i { color: var(--primary); }
+
+/* ===== VISUAL COMPONENTS ===== */
+.live-feed, .point-cloud-container {
+    flex: 1;
+    background-color: #000;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #333;
+}
+
+.live-feed img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.live-feed-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(rgba(37, 99, 235, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(37, 99, 235, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+    pointer-events: none;
+}
+
+.point-cloud-controls {
+    position: absolute;
+    top: 1rem; right: 1rem;
+    display: flex; gap: 0.5rem;
+    z-index: 10;
+}
+
+.point-cloud-info {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    background: rgba(0,0,0,0.7);
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+/* ===== STATUS CARDS ===== */
+.status-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.status-card {
+    background: rgba(255,255,255,0.03);
+    padding: 0.75rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.status-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin-bottom: 0.25rem;
+}
+
+.status-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.status-value.success { color: var(--success); }
+.status-value.rpm { color: var(--primary); }
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.2rem 0.5rem;
+    background: rgba(255,255,255,0.1);
+    border-radius: 4px;
+    font-size: 0.75rem;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-container {
+    background: rgba(255,255,255,0.05);
+    height: 6px;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 0.25rem;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--primary);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+/* ===== CONTROLS & FORMS ===== */
+.form-group {
+    margin-bottom: 0.75rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.form-control {
+    width: 100%;
+    background: rgba(0,0,0,0.2);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.input-with-unit {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-unit .form-control { padding-right: 2rem; }
+.input-with-unit .unit {
+    position: absolute;
+    right: 0.5rem;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-primary, .start-scan-btn {
+    background: var(--primary);
+    color: white;
+    width: 100%;
+}
+.btn-primary:hover, .start-scan-btn:hover { background: var(--primary-light); }
+
+.btn-secondary {
+    background: rgba(255,255,255,0.05);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+}
+.btn-secondary:hover { background: rgba(255,255,255,0.1); }
+
+.btn-warning { background: var(--warning); color: #000; }
+.btn-success { background: var(--success); color: #000; }
+.btn-error, .stop-scan-btn { background: var(--error); color: white; width: 100%; }
+
+.btn-small { padding: 0.25rem 0.5rem; font-size: 0.75rem; }
+
+/* Control Grid for Jog Buttons */
+.control-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.control-btn {
+    background: var(--bg-hover);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    padding: 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.control-btn:hover { border-color: var(--primary); }
+
+/* Presets */
+.preset-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.active-preset {
+    background: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: white !important;
+}
+
+/* History List */
+.scan-history {
+    flex: 1;
+    overflow-y: auto;
+    background: rgba(0,0,0,0.2);
+    border-radius: 4px;
+    padding: 0.5rem;
+    max-height: 120px;
+}
+
+.scan-history-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    padding: 0.4rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: none; justify-content: center; align-items: center;
+    z-index: 1000;
+}
+.modal-overlay.show { display: flex; }
+.modal-box {
+    background: var(--bg-card);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    text-align: center;
+    border: 1px solid var(--border);
+    min-width: 300px;
+}
+.modal-icon { font-size: 2rem; margin-bottom: 1rem; color: var(--primary); }
+.modal-icon.error { color: var(--error); }
+.modal-icon.success { color: var(--success); }
+.modal-actions { display: flex; gap: 1rem; margin-top: 1.5rem; }
+
+/* Range Slider */
+input[type=range] {
+    width: 100%;
+    accent-color: var(--primary);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .dashboard-container { display: block; height: auto; }
+    .visual-stage { display: block; height: auto; }
+    .section { margin-bottom: 1rem; height: auto; }
+    .live-feed, .point-cloud-container { height: 350px; margin-bottom: 1rem; }
+    .control-deck { display: grid; grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+    .control-deck { grid-template-columns: 1fr; }
+}

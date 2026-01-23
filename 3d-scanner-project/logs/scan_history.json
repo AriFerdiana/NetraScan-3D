@@ -1,0 +1,173 @@
+[
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T11:09:23.351656",
+    "step_angle": 5.0,
+    "points_count": 0,
+    "duration_seconds": 158.3,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T11:13:34.524837",
+    "step_angle": 5.0,
+    "points_count": 0,
+    "duration_seconds": 110.3,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T11:27:25.353737",
+    "step_angle": 5.0,
+    "points_count": 0,
+    "duration_seconds": 80.2,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 2,
+    "timestamp": "2026-01-22T11:33:52.075345",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 49.3,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 3,
+    "timestamp": "2026-01-22T11:36:19.566894",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 50.3,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T12:25:17.894748",
+    "step_angle": 5.0,
+    "points_count": 0,
+    "duration_seconds": 126.0,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T12:31:10.380633",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 73.4,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-23T11:41:18.352972",
+    "step_angle": 0.9,
+    "points_count": 0,
+    "duration_seconds": 30.9,
+    "status": "cancelled",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 2,
+    "timestamp": "2026-01-23T11:49:08.668502",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 89.9,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-23T12:59:03.734260",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 67.3,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 2,
+    "timestamp": "2026-01-23T13:00:44.320218",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 63.7,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-23T13:15:26.500318",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 90.4,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-23T14:20:02.672660",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 118.1,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 2,
+    "timestamp": "2026-01-23T14:22:09.215433",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 109.9,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-23T14:26:12.924859",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 104.0,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-23T14:34:56.105359",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 94.6,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-23T14:41:25.900081",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 14.7,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 2,
+    "timestamp": "2026-01-23T14:41:41.341459",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 6.6,
+    "status": "cancelled",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-23T15:17:11.663634",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 14.0,
+    "status": "cancelled",
+    "points_per_second": 0.0
+  }
+]

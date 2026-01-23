@@ -1,0 +1,271 @@
+2026-01-22 10:41:31,438 - 3DScanner - INFO - ============================================================
+2026-01-22 10:41:31,439 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 10:41:31,440 - 3DScanner - INFO - ============================================================
+2026-01-22 10:47:29,957 - 3DScanner - INFO - ============================================================
+2026-01-22 10:47:29,957 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 10:47:29,958 - 3DScanner - INFO - ============================================================
+2026-01-22 10:49:01,932 - 3DScanner - INFO - ============================================================
+2026-01-22 10:49:01,935 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 10:49:01,936 - 3DScanner - INFO - ============================================================
+2026-01-22 10:56:45,704 - 3DScanner - INFO - ============================================================
+2026-01-22 10:56:45,705 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 10:56:45,705 - 3DScanner - INFO - ============================================================
+2026-01-22 10:56:47,276 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 10:56:47,276 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 10:56:47,504 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:47] "GET / HTTP/1.1" 200 -
+2026-01-22 10:56:47,702 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:47] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-22 10:56:47,799 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:47] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 10:56:47,842 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:47] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-22 10:56:47,927 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:47] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-22 10:56:47,990 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:47] "GET /socket.io/?EIO=4&transport=polling&t=PlZsF_2 HTTP/1.1" 200 -
+2026-01-22 10:56:48,443 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:48] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 10:56:48,550 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:48] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 10:56:48,581 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:48] "GET /socket.io/?EIO=4&transport=polling&t=PlZsG4I&sid=CFKsdAjOZDtGreNRAAAA HTTP/1.1" 200 -
+2026-01-22 10:56:48,585 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-22 10:56:48,834 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:48] "POST /socket.io/?EIO=4&transport=polling&t=PlZsG4F&sid=CFKsdAjOZDtGreNRAAAA HTTP/1.1" 200 -
+2026-01-22 10:56:48,896 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:56:48] "GET /socket.io/?EIO=4&transport=polling&t=PlZsG9C&sid=CFKsdAjOZDtGreNRAAAA HTTP/1.1" 200 -
+2026-01-22 10:57:25,252 - 3DScanner - INFO - Motor control: right
+2026-01-22 10:57:25,253 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:57:25] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 10:57:41,924 - 3DScanner - INFO - Scan started: scan_1769054261615, angle=0.9°
+2026-01-22 10:57:41,925 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:57:41] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 10:58:00,406 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:58:00] "[31m[1mPOST /api/scan/start HTTP/1.1[0m" 409 -
+2026-01-22 10:58:04,822 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:58:04] "[31m[1mPOST /api/scan/start HTTP/1.1[0m" 409 -
+2026-01-22 10:58:10,883 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:58:10] "[31m[1mPOST /api/scan/start HTTP/1.1[0m" 409 -
+2026-01-22 10:58:24,668 - 3DScanner - INFO - Motor control: left
+2026-01-22 10:58:24,669 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 10:58:24] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:05:48,658 - 3DScanner - INFO - ============================================================
+2026-01-22 11:05:48,658 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 11:05:48,659 - 3DScanner - INFO - ============================================================
+2026-01-22 11:05:50,014 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 11:05:50,015 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 11:05:51,164 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:05:51] "GET /socket.io/?EIO=4&transport=polling&t=PlZuKY6 HTTP/1.1" 200 -
+2026-01-22 11:05:51,475 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:05:51] "GET /socket.io/?EIO=4&transport=polling&t=PlZuKd4&sid=Ozne9PExcApnRtAWAAAA HTTP/1.1" 200 -
+2026-01-22 11:05:51,488 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:05:51] "GET /socket.io/?EIO=4&transport=polling&t=PlZuKhy&sid=Ozne9PExcApnRtAWAAAA HTTP/1.1" 200 -
+2026-01-22 11:05:51,613 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:05:51] "POST /socket.io/?EIO=4&transport=polling&t=PlZuKd2&sid=Ozne9PExcApnRtAWAAAA HTTP/1.1" 200 -
+2026-01-22 11:06:39,062 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:39] "GET /socket.io/?EIO=4&transport=websocket&sid=Ozne9PExcApnRtAWAAAA HTTP/1.1" 200 -
+2026-01-22 11:06:39,375 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:39] "GET / HTTP/1.1" 200 -
+2026-01-22 11:06:39,489 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:39] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 11:06:39,710 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 11:06:39,721 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:39] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 11:06:39,771 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:39] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-22 11:06:40,092 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:40] "GET /socket.io/?EIO=4&transport=polling&t=PlZuWUc HTTP/1.1" 200 -
+2026-01-22 11:06:40,246 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:40] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 11:06:40,424 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:40] "GET /socket.io/?EIO=4&transport=polling&t=PlZuWZa&sid=FySsQxXEc9rQUA8KAAAC HTTP/1.1" 200 -
+2026-01-22 11:06:40,467 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:40] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 11:06:40,617 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:40] "POST /socket.io/?EIO=4&transport=polling&t=PlZuWZX&sid=FySsQxXEc9rQUA8KAAAC HTTP/1.1" 200 -
+2026-01-22 11:06:45,002 - 3DScanner - INFO - Scan started: scan_1769054804694, angle=5.0°
+2026-01-22 11:06:45,004 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:45] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 11:06:51,522 - 3DScanner - INFO - Motor control: right
+2026-01-22 11:06:51,523 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:51] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:06:56,612 - 3DScanner - INFO - Motor control: right
+2026-01-22 11:06:56,613 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:06:56] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:07:06,085 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:07:06,086 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:07:06] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:07:06,984 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:07:06,985 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:07:06] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:07:10,546 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:07:10,547 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:07:10] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:07:12,019 - 3DScanner - INFO - Motor control: move_to
+2026-01-22 11:07:12,020 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:07:12] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:07:19,161 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:07:19,172 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:07:19] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:07:48,537 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:07:48] "[31m[1mPOST /api/scan/start HTTP/1.1[0m" 409 -
+2026-01-22 11:09:23,352 - 3DScanner - INFO - Scan #1: 0 points in 158.3s (0.0 pts/sec)
+2026-01-22 11:09:43,166 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:09:43,167 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:09:43] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:11:27,459 - 3DScanner - INFO - ============================================================
+2026-01-22 11:11:27,461 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 11:11:27,463 - 3DScanner - INFO - ============================================================
+2026-01-22 11:11:29,058 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 11:11:29,058 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 11:11:29,831 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:29] "GET / HTTP/1.1" 200 -
+2026-01-22 11:11:29,961 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:29] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 11:11:30,215 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 11:11:30,259 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-22 11:11:30,381 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:30] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 11:11:30,746 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:30] "GET /socket.io/?EIO=4&transport=polling&t=PlZvdS7 HTTP/1.1" 200 -
+2026-01-22 11:11:30,955 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:30] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 11:11:30,970 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-22 11:11:31,065 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:31] "GET /socket.io/?EIO=4&transport=polling&t=PlZvdX1&sid=OGT0FDxhw4Z9oZCkAAAA HTTP/1.1" 200 -
+2026-01-22 11:11:31,268 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:31] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 11:11:31,392 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:31] "POST /socket.io/?EIO=4&transport=polling&t=PlZvdW_&sid=OGT0FDxhw4Z9oZCkAAAA HTTP/1.1" 200 -
+2026-01-22 11:11:44,209 - 3DScanner - INFO - Scan started: objek1, angle=5.0°
+2026-01-22 11:11:44,210 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:11:44] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 11:12:37,806 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:12:37] "[31m[1mPOST /api/scan/start HTTP/1.1[0m" 409 -
+2026-01-22 11:13:34,524 - 3DScanner - INFO - Scan #1: 0 points in 110.3s (0.0 pts/sec)
+2026-01-22 11:19:25,303 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:19:25,304 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:19:25] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:19:51,112 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:19:51,113 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:19:51] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:20:58,703 - 3DScanner - INFO - ============================================================
+2026-01-22 11:20:58,704 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 11:20:58,704 - 3DScanner - INFO - ============================================================
+2026-01-22 11:21:00,291 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 11:21:00,292 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 11:21:02,102 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:21:02] "GET /socket.io/?EIO=4&transport=polling&t=PlZxoxW HTTP/1.1" 200 -
+2026-01-22 11:21:02,412 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:21:02] "GET /socket.io/?EIO=4&transport=polling&t=PlZxp0T&sid=rIHSdZpZRG3JrtVvAAAA HTTP/1.1" 200 -
+2026-01-22 11:21:02,423 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:21:02] "GET /socket.io/?EIO=4&transport=polling&t=PlZxp5H&sid=rIHSdZpZRG3JrtVvAAAA HTTP/1.1" 200 -
+2026-01-22 11:21:02,599 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:21:02] "POST /socket.io/?EIO=4&transport=polling&t=PlZxp0R&sid=rIHSdZpZRG3JrtVvAAAA HTTP/1.1" 200 -
+2026-01-22 11:21:16,378 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:21:16,380 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:21:16] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:23:24,469 - 3DScanner - INFO - ============================================================
+2026-01-22 11:23:24,470 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 11:23:24,471 - 3DScanner - INFO - ============================================================
+2026-01-22 11:23:26,329 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 11:23:26,329 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 11:23:26,670 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:26] "GET / HTTP/1.1" 200 -
+2026-01-22 11:23:26,763 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:26] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 11:23:26,885 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 11:23:27,029 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:27] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 11:23:27,139 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:27] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-22 11:23:27,456 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:27] "GET /socket.io/?EIO=4&transport=polling&t=PlZyMQj HTTP/1.1" 200 -
+2026-01-22 11:23:27,525 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:27] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 11:23:27,786 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:27] "GET /socket.io/?EIO=4&transport=polling&t=PlZyMVc&sid=tFr6UgvKUbPDpuiCAAAA HTTP/1.1" 200 -
+2026-01-22 11:23:27,855 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:27] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 11:23:28,029 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:28] "POST /socket.io/?EIO=4&transport=polling&t=PlZyMVa&sid=tFr6UgvKUbPDpuiCAAAA HTTP/1.1" 200 -
+2026-01-22 11:23:36,024 - 3DScanner - INFO - Motor control: right
+2026-01-22 11:23:36,025 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:36] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:23:40,091 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:23:40,092 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:40] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:23:51,957 - 3DScanner - INFO - Motor control: right
+2026-01-22 11:23:51,958 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:51] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:23:55,948 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:23:55,949 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:23:55] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:26:05,115 - 3DScanner - INFO - Scan started: scan_1769055964804, angle=5.0°
+2026-01-22 11:26:05,117 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:26:05] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 11:27:25,353 - 3DScanner - INFO - Scan #1: 0 points in 80.2s (0.0 pts/sec)
+2026-01-22 11:27:54,282 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:54] "GET /socket.io/?EIO=4&transport=websocket&sid=tFr6UgvKUbPDpuiCAAAA HTTP/1.1" 200 -
+2026-01-22 11:27:54,606 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:54] "GET / HTTP/1.1" 200 -
+2026-01-22 11:27:54,948 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:54] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-22 11:27:55,024 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-22 11:27:55,088 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-22 11:27:55,098 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 11:27:55,198 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "GET /socket.io/?EIO=4&transport=polling&t=PlZzNrX HTTP/1.1" 200 -
+2026-01-22 11:27:55,578 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 11:27:55,591 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "GET /socket.io/?EIO=4&transport=polling&t=PlZzNuH&sid=iVhFSMsiQnY7L2Y8AAAC HTTP/1.1" 200 -
+2026-01-22 11:27:55,599 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-22 11:27:55,626 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 11:27:55,800 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "POST /socket.io/?EIO=4&transport=polling&t=PlZzNuE&sid=iVhFSMsiQnY7L2Y8AAAC HTTP/1.1" 200 -
+2026-01-22 11:27:55,915 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:27:55] "GET /socket.io/?EIO=4&transport=polling&t=PlZzNzO&sid=iVhFSMsiQnY7L2Y8AAAC HTTP/1.1" 200 -
+2026-01-22 11:29:01,779 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:29:01,780 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:29:01] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:29:06,466 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:29:06,468 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:29:06] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:29:10,778 - 3DScanner - INFO - Motor control: left
+2026-01-22 11:29:10,779 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:29:10] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:29:16,030 - 3DScanner - INFO - Motor control: left
+2026-01-22 11:29:16,032 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:29:16] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:29:23,501 - 3DScanner - INFO - Motor control: left
+2026-01-22 11:29:23,503 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:29:23] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 11:32:27,303 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:27] "[33mGET /api/debug/position HTTP/1.1[0m" 404 -
+2026-01-22 11:32:41,301 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:41] "GET /socket.io/?EIO=4&transport=websocket&sid=iVhFSMsiQnY7L2Y8AAAC HTTP/1.1" 200 -
+2026-01-22 11:32:41,615 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:41] "GET / HTTP/1.1" 200 -
+2026-01-22 11:32:41,979 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:41] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-22 11:32:42,082 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:42] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 11:32:42,105 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:42] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-22 11:32:42,108 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:42] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-22 11:32:42,225 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:42] "GET /socket.io/?EIO=4&transport=polling&t=PlZ-TwB HTTP/1.1" 200 -
+2026-01-22 11:32:42,529 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:42] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 11:32:42,548 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:42] "GET /socket.io/?EIO=4&transport=polling&t=PlZ-Txz&sid=hkpYF14J0ITry6WhAAAE HTTP/1.1" 200 -
+2026-01-22 11:32:42,563 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-22 11:32:42,888 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:42] "GET /socket.io/?EIO=4&transport=polling&t=PlZ-U1D&sid=hkpYF14J0ITry6WhAAAE HTTP/1.1" 200 -
+2026-01-22 11:32:43,035 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:43] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 11:32:43,098 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:32:43] "POST /socket.io/?EIO=4&transport=polling&t=PlZ-Txx&sid=hkpYF14J0ITry6WhAAAE HTTP/1.1" 200 -
+2026-01-22 11:33:02,814 - 3DScanner - INFO - Scan started: scan_1769056382505, angle=10.0°
+2026-01-22 11:33:02,816 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:33:02] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 11:33:52,075 - 3DScanner - INFO - Scan #2: 0 points in 49.3s (0.0 pts/sec)
+2026-01-22 11:35:29,227 - 3DScanner - INFO - Scan started: scan_1769056528919, angle=10.0°
+2026-01-22 11:35:29,228 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:35:29] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 11:36:19,566 - 3DScanner - INFO - Scan #3: 0 points in 50.3s (0.0 pts/sec)
+2026-01-22 11:37:52,792 - 3DScanner - INFO - Motor control: home
+2026-01-22 11:37:52,794 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 11:37:52] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:22:14,642 - 3DScanner - INFO - ============================================================
+2026-01-22 12:22:14,643 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 12:22:14,644 - 3DScanner - INFO - ============================================================
+2026-01-22 12:22:16,228 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 12:22:16,229 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 12:22:16,469 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:16] "GET /socket.io/?EIO=4&transport=polling&t=Pla9p_X HTTP/1.1" 200 -
+2026-01-22 12:22:16,781 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:16] "GET /socket.io/?EIO=4&transport=polling&t=Pla9q4U&sid=46r05HRjc8UP-SHDAAAA HTTP/1.1" 200 -
+2026-01-22 12:22:16,795 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:16] "GET /socket.io/?EIO=4&transport=polling&t=Pla9q9I&sid=46r05HRjc8UP-SHDAAAA HTTP/1.1" 200 -
+2026-01-22 12:22:16,927 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:16] "POST /socket.io/?EIO=4&transport=polling&t=Pla9q4S&sid=46r05HRjc8UP-SHDAAAA HTTP/1.1" 200 -
+2026-01-22 12:22:31,911 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:31] "GET /socket.io/?EIO=4&transport=websocket&sid=46r05HRjc8UP-SHDAAAA HTTP/1.1" 200 -
+2026-01-22 12:22:32,420 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:32] "GET / HTTP/1.1" 200 -
+2026-01-22 12:22:32,588 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:32] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 12:22:32,759 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 12:22:32,883 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:32] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 12:22:32,980 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:32] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-22 12:22:33,299 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:33] "GET /socket.io/?EIO=4&transport=polling&t=Pla9u6V HTTP/1.1" 200 -
+2026-01-22 12:22:33,452 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:33] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 12:22:33,636 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:33] "GET /socket.io/?EIO=4&transport=polling&t=Pla9uBY&sid=PjBXs2XX2lBp4BUYAAAC HTTP/1.1" 200 -
+2026-01-22 12:22:33,805 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:33] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 12:22:33,910 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:22:33] "POST /socket.io/?EIO=4&transport=polling&t=Pla9uBU&sid=PjBXs2XX2lBp4BUYAAAC HTTP/1.1" 200 -
+2026-01-22 12:23:03,732 - 3DScanner - INFO - Scan started: scan_1769059383423, angle=5.0°
+2026-01-22 12:23:03,734 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:23:03] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 12:25:17,894 - 3DScanner - INFO - Scan #1: 0 points in 126.0s (0.0 pts/sec)
+2026-01-22 12:25:51,229 - 3DScanner - INFO - Motor control: home
+2026-01-22 12:25:51,230 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:25:51] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:26:04,607 - 3DScanner - INFO - Motor control: home
+2026-01-22 12:26:04,609 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:26:04] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:26:16,961 - 3DScanner - INFO - Motor control: right
+2026-01-22 12:26:16,963 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:26:16] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:26:23,024 - 3DScanner - INFO - Motor control: home
+2026-01-22 12:26:23,025 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:26:23] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:29:16,737 - 3DScanner - INFO - ============================================================
+2026-01-22 12:29:16,738 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 12:29:16,739 - 3DScanner - INFO - ============================================================
+2026-01-22 12:29:18,385 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 12:29:18,386 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 12:29:18,638 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:18] "GET / HTTP/1.1" 200 -
+2026-01-22 12:29:18,646 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:18] "GET /socket.io/?EIO=4&transport=polling&t=PlaBR6S HTTP/1.1" 200 -
+2026-01-22 12:29:18,963 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 12:29:18,995 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:18] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 12:29:18,998 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:18] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-22 12:29:19,052 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:19] "GET /socket.io/?EIO=4&transport=polling&t=PlaBREi HTTP/1.1" 200 -
+2026-01-22 12:29:19,107 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:19] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 12:29:19,438 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:19] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 12:29:19,444 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:19] "GET /socket.io/?EIO=4&transport=polling&t=PlaBRGa&sid=zegyOMIXKJRZV3YzAAAB HTTP/1.1" 200 -
+2026-01-22 12:29:19,472 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:19] "GET /socket.io/?EIO=4&transport=polling&t=PlaBRLR&sid=zegyOMIXKJRZV3YzAAAB HTTP/1.1" 200 -
+2026-01-22 12:29:19,575 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:19] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 12:29:19,680 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:19] "POST /socket.io/?EIO=4&transport=polling&t=PlaBRGY&sid=zegyOMIXKJRZV3YzAAAB HTTP/1.1" 200 -
+2026-01-22 12:29:25,745 - 3DScanner - INFO - Motor control: home
+2026-01-22 12:29:25,746 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:25] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:29:37,489 - 3DScanner - INFO - Motor control: right
+2026-01-22 12:29:37,491 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:37] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:29:43,180 - 3DScanner - INFO - Motor control: home
+2026-01-22 12:29:43,181 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:43] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:29:52,868 - 3DScanner - INFO - Scan started: scan_1769059792559, angle=10.0°
+2026-01-22 12:29:52,871 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:29:52] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 12:31:10,380 - 3DScanner - INFO - Scan #1: 0 points in 73.4s (0.0 pts/sec)
+2026-01-22 12:31:21,903 - 3DScanner - INFO - Motor control: home
+2026-01-22 12:31:21,905 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:31:21] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:31:26,212 - 3DScanner - INFO - Motor control: left
+2026-01-22 12:31:26,213 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:31:26] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:31:30,104 - 3DScanner - INFO - Motor control: left
+2026-01-22 12:31:30,105 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:31:30] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:31:33,064 - 3DScanner - INFO - Motor control: left
+2026-01-22 12:31:33,065 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:31:33] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:31:37,803 - 3DScanner - INFO - Motor control: right
+2026-01-22 12:31:37,805 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:31:37] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:31:41,608 - 3DScanner - INFO - Motor control: right
+2026-01-22 12:31:41,609 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:31:41] "POST /api/control HTTP/1.1" 200 -

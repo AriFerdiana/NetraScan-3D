@@ -1,0 +1,165 @@
+2026-01-22 12:38:21,370 - 3DScanner - INFO - ============================================================
+2026-01-22 12:38:21,371 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 12:38:21,371 - 3DScanner - INFO - ============================================================
+2026-01-22 12:38:22,957 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 12:38:22,959 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 12:38:23,000 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:23] "GET / HTTP/1.1" 200 -
+2026-01-22 12:38:23,154 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:23] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 12:38:23,335 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:23] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-22 12:38:23,356 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:23] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-22 12:38:23,424 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:23] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-22 12:38:23,755 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:23] "GET /socket.io/?EIO=4&transport=polling&t=PlaDW9J HTTP/1.1" 200 -
+2026-01-22 12:38:23,844 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:23] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 12:38:24,104 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:24] "GET /socket.io/?EIO=4&transport=polling&t=PlaDWEL&sid=Nz5L6hfeiuic5oi3AAAA HTTP/1.1" 200 -
+2026-01-22 12:38:24,231 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:24] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 12:38:24,348 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:38:24] "POST /socket.io/?EIO=4&transport=polling&t=PlaDWEH&sid=Nz5L6hfeiuic5oi3AAAA HTTP/1.1" 200 -
+2026-01-22 12:39:12,908 - 3DScanner - INFO - Scan started: scan_1769060352597, angle=10.0°
+2026-01-22 12:39:12,909 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:39:12] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 12:40:21,003 - 3DScanner - INFO - Scan #1: 0 points in 68.1s (0.0 pts/sec)
+2026-01-22 12:47:50,863 - 3DScanner - INFO - ============================================================
+2026-01-22 12:47:50,865 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 12:47:50,866 - 3DScanner - INFO - ============================================================
+2026-01-22 12:47:52,202 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 12:47:52,204 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 12:47:52,394 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:52] "GET /socket.io/?EIO=4&transport=polling&t=PlaFggg HTTP/1.1" 200 -
+2026-01-22 12:47:52,728 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:52] "GET /socket.io/?EIO=4&transport=polling&t=PlaFh3L&sid=aH_GuPAzXLvui8StAAAA HTTP/1.1" 200 -
+2026-01-22 12:47:52,645 - engineio.server - ERROR - message handler error
+Traceback (most recent call last):
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\flask_socketio\__init__.py", line 824, in _handle_event
+    ret = handler(auth)
+TypeError: handle_connect() takes 0 positional arguments but 1 was given
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\engineio\server.py", line 450, in run_handler
+    return self.handlers[event](*args)
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\socketio\server.py", line 782, in _handle_eio_message
+    self._handle_connect(eio_sid, pkt.namespace, pkt.data)
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\socketio\server.py", line 672, in _handle_connect
+    success = self._trigger_event(
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\socketio\server.py", line 749, in _trigger_event
+    return self.handlers[namespace][event](*args)
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\flask_socketio\__init__.py", line 282, in _handler
+    return self._handle_event(handler, message, namespace, sid,
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\flask_socketio\__init__.py", line 826, in _handle_event
+    ret = handler()
+  File "c:\IFAC\Utama\3d-scanner-project\app.py", line 492, in handle_connect
+    emit('connected', {'message': 'Server Connected'})
+NameError: name 'emit' is not defined
+2026-01-22 12:47:52,769 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:52] "POST /socket.io/?EIO=4&transport=polling&t=PlaFh3I&sid=aH_GuPAzXLvui8StAAAA HTTP/1.1" 200 -
+2026-01-22 12:47:52,918 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:52] "GET /socket.io/?EIO=4&transport=websocket&sid=aH_GuPAzXLvui8StAAAA HTTP/1.1" 200 -
+2026-01-22 12:47:52,968 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:52] "GET / HTTP/1.1" 200 -
+2026-01-22 12:47:53,350 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:53] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 12:47:53,483 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 12:47:53,523 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:53] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 12:47:53,579 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:53] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-22 12:47:53,904 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:53] "GET /socket.io/?EIO=4&transport=polling&t=PlaFhLu HTTP/1.1" 200 -
+2026-01-22 12:47:54,061 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:54] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 12:47:54,138 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:54] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 12:47:54,242 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:54] "GET /socket.io/?EIO=4&transport=polling&t=PlaFhQ-&sid=FTjaf7abKV7Si-7PAAAC HTTP/1.1" 200 -
+2026-01-22 12:47:54,228 - engineio.server - ERROR - message handler error
+Traceback (most recent call last):
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\flask_socketio\__init__.py", line 824, in _handle_event
+    ret = handler(auth)
+TypeError: handle_connect() takes 0 positional arguments but 1 was given
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\engineio\server.py", line 450, in run_handler
+    return self.handlers[event](*args)
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\socketio\server.py", line 782, in _handle_eio_message
+    self._handle_connect(eio_sid, pkt.namespace, pkt.data)
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\socketio\server.py", line 672, in _handle_connect
+    success = self._trigger_event(
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\socketio\server.py", line 749, in _trigger_event
+    return self.handlers[namespace][event](*args)
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\flask_socketio\__init__.py", line 282, in _handler
+    return self._handle_event(handler, message, namespace, sid,
+  File "C:\Users\Ari Ferdiana\AppData\Local\Programs\Python\Python310\lib\site-packages\flask_socketio\__init__.py", line 826, in _handle_event
+    ret = handler()
+  File "c:\IFAC\Utama\3d-scanner-project\app.py", line 492, in handle_connect
+    emit('connected', {'message': 'Server Connected'})
+NameError: name 'emit' is not defined
+2026-01-22 12:47:54,245 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:54] "POST /socket.io/?EIO=4&transport=polling&t=PlaFhQv&sid=FTjaf7abKV7Si-7PAAAC HTTP/1.1" 200 -
+2026-01-22 12:47:59,467 - 3DScanner - INFO - Scan started: scan_1769060879158, angle=5.0°
+2026-01-22 12:47:59,470 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:47:59] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 12:49:53,458 - 3DScanner - INFO - Scan #1: 0 points in 113.99004888534546s (0.0 pts/sec)
+2026-01-22 12:50:18,108 - 3DScanner - INFO - ============================================================
+2026-01-22 12:50:18,109 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 12:50:18,109 - 3DScanner - INFO - ============================================================
+2026-01-22 12:50:19,585 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 12:50:19,586 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 12:50:19,660 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:19] "GET / HTTP/1.1" 200 -
+2026-01-22 12:50:19,776 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:19] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 12:50:20,008 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 12:50:20,028 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:20] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 12:50:20,076 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:20] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-22 12:50:20,459 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:20] "GET /socket.io/?EIO=4&transport=polling&t=PlaGF7s HTTP/1.1" 200 -
+2026-01-22 12:50:20,620 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:20] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 12:50:20,816 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:20] "GET /socket.io/?EIO=4&transport=polling&t=PlaGFCn&sid=rJTA5PYSby9HOpwfAAAA HTTP/1.1" 200 -
+2026-01-22 12:50:21,102 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:21] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 12:50:21,226 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:21] "POST /socket.io/?EIO=4&transport=polling&t=PlaGFCm&sid=rJTA5PYSby9HOpwfAAAA HTTP/1.1" 200 -
+2026-01-22 12:50:35,697 - 3DScanner - INFO - Motor control: right
+2026-01-22 12:50:35,699 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:35] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:50:39,909 - 3DScanner - INFO - Motor control: left
+2026-01-22 12:50:39,911 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:39] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:50:51,547 - 3DScanner - INFO - Motor control: right
+2026-01-22 12:50:51,548 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:51] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:50:56,805 - 3DScanner - INFO - Motor control: left
+2026-01-22 12:50:56,806 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:50:56] "POST /api/control HTTP/1.1" 200 -
+2026-01-22 12:52:15,009 - 3DScanner - INFO - ============================================================
+2026-01-22 12:52:15,011 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 12:52:15,013 - 3DScanner - INFO - ============================================================
+2026-01-22 12:52:16,608 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 12:52:16,609 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 12:52:17,533 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:17] "GET / HTTP/1.1" 200 -
+2026-01-22 12:52:17,663 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:17] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 12:52:17,853 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 12:52:17,912 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:17] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 12:52:17,921 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:17] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-22 12:52:18,309 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:18] "GET /socket.io/?EIO=4&transport=polling&t=PlaGhvH HTTP/1.1" 200 -
+2026-01-22 12:52:18,538 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:18] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 12:52:18,633 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:18] "GET /socket.io/?EIO=4&transport=polling&t=PlaGh-G&sid=Ia8zzr37qhECSgYKAAAA HTTP/1.1" 200 -
+2026-01-22 12:52:18,748 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:18] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 12:52:18,810 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:18] "POST /socket.io/?EIO=4&transport=polling&t=PlaGh-E&sid=Ia8zzr37qhECSgYKAAAA HTTP/1.1" 200 -
+2026-01-22 12:52:29,624 - 3DScanner - INFO - Scan started: scan_1769061149314, angle=10.0°
+2026-01-22 12:52:29,625 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:52:29] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 12:53:53,130 - 3DScanner - INFO - Scan #1: 0 points in 83.5s (0.0 pts/sec)
+2026-01-22 12:54:06,453 - 3DScanner - INFO - ============================================================
+2026-01-22 12:54:06,454 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-22 12:54:06,455 - 3DScanner - INFO - ============================================================
+2026-01-22 12:54:07,985 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-22 12:54:07,986 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-22 12:54:08,198 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:08] "GET / HTTP/1.1" 200 -
+2026-01-22 12:54:08,335 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:08] "GET /video_feed HTTP/1.1" 200 -
+2026-01-22 12:54:08,528 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-22 12:54:08,547 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:08] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-22 12:54:08,566 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:08] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-22 12:54:08,888 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:08] "GET /socket.io/?EIO=4&transport=polling&t=PlaH6uy HTTP/1.1" 200 -
+2026-01-22 12:54:09,138 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:09] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-22 12:54:09,220 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:09] "GET /socket.io/?EIO=4&transport=polling&t=PlaH6-6&sid=sysLtUmHeIJ4hIm-AAAA HTTP/1.1" 200 -
+2026-01-22 12:54:09,445 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:09] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-22 12:54:09,561 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:09] "POST /socket.io/?EIO=4&transport=polling&t=PlaH6-2&sid=sysLtUmHeIJ4hIm-AAAA HTTP/1.1" 200 -
+2026-01-22 12:54:17,083 - 3DScanner - INFO - Scan started: scan_1769061256773, angle=5.0°
+2026-01-22 12:54:17,084 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:17] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 12:54:27,899 - 3DScanner - INFO - Scan #1: 0 points in 10.8s (0.0 pts/sec)
+2026-01-22 12:54:44,009 - 3DScanner - INFO - Scan started: scan_1769061283701, angle=10.0°
+2026-01-22 12:54:44,010 - werkzeug - INFO - 127.0.0.1 - - [22/Jan/2026 12:54:44] "POST /api/scan/start HTTP/1.1" 200 -
+2026-01-22 12:56:04,674 - 3DScanner - INFO - Scan #2: 0 points in 80.7s (0.0 pts/sec)

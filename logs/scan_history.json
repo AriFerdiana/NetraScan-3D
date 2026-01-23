@@ -1,0 +1,47 @@
+[
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T12:40:21.003948",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 68.1,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T12:49:53.458573",
+    "step_angle": 5.0,
+    "points_count": 0,
+    "duration_seconds": 113.99004888534546,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T12:53:53.130347",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 83.5,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 1,
+    "timestamp": "2026-01-22T12:54:27.899589",
+    "step_angle": 5.0,
+    "points_count": 0,
+    "duration_seconds": 10.8,
+    "status": "completed",
+    "points_per_second": 0.0
+  },
+  {
+    "scan_id": 2,
+    "timestamp": "2026-01-22T12:56:04.674041",
+    "step_angle": 10.0,
+    "points_count": 0,
+    "duration_seconds": 80.7,
+    "status": "completed",
+    "points_per_second": 0.0
+  }
+]
