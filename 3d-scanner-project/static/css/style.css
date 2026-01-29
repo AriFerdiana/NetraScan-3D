@@ -1,5 +1,4 @@
 /* 3D Scanner Control Center - Professional Dashboard Theme */
-
 /* ===== RESET & BASE STYLES ===== */
 * {
     margin: 0;
@@ -19,8 +18,8 @@
     --info: #3b82f6;
     
     /* Background Colors */
-    --bg-dark: #0f172a;       /* Main Background */
-    --bg-card: #1e293b;       /* Card Background */
+    --bg-dark: #0f172a;
+    --bg-card: #1e293b;
     --bg-hover: #334155;
     --bg-light: #f8fafc;
     
@@ -50,8 +49,6 @@ body {
     line-height: 1.5;
     min-height: 100vh;
     overflow-x: hidden;
-    display: flex;
-    flex-direction: column;
 }
 
 /* ===== HEADER ===== */
@@ -62,9 +59,13 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    right: 0;
     z-index: 100;
+    backdrop-filter: blur(10px);
+    height: 70px;
 }
 
 .logo {
@@ -83,7 +84,10 @@ header {
     justify-content: center;
 }
 
-.logo-icon i { font-size: 1rem; color: white; }
+.logo-icon i {
+    font-size: 1rem;
+    color: white;
+}
 
 .logo-text h1 {
     font-size: 1.1rem;
@@ -98,7 +102,6 @@ header {
     margin: 0;
 }
 
-/* Connection Status */
 .connection-status {
     display: flex;
     align-items: center;
@@ -115,11 +118,13 @@ header {
     border-radius: 50%;
     background-color: var(--error);
     box-shadow: 0 0 5px var(--error);
+    animation: pulse 2s infinite;
 }
 
 .status-indicator.connected {
     background-color: var(--success);
     box-shadow: 0 0 5px var(--success);
+    animation: none;
 }
 
 .status-text {
@@ -127,54 +132,111 @@ header {
     font-weight: 500;
 }
 
-/* ===== DASHBOARD GRID LAYOUT ===== */
-.dashboard-container {
-    display: grid;
-    grid-template-rows: auto 1fr;
-    gap: 1rem;
-    padding: 1rem;
-    max-width: 1800px;
-    margin: 0 auto;
-    width: 100%;
-    height: calc(100vh - 70px); /* Fill remaining height */
+@keyframes pulse {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
 }
 
-/* --- TOP ROW: VISUAL STAGE --- */
+/* ===== MAIN DASHBOARD LAYOUT ===== */
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+    max-width: 1800px;
+    margin: 70px auto 1rem; /* Margin top untuk header fixed */
+    width: 100%;
+    min-height: calc(100vh - 70px);
+    overflow-y: auto; /* Bisa scroll vertikal */
+}
+
+/* ===== VISUAL STAGE - TOP SECTION ===== */
 .visual-stage {
     display: grid;
-    grid-template-columns: 1fr 1fr; /* Split 50/50 */
+    grid-template-columns: 1fr 1fr;
     gap: 1rem;
     min-height: 400px;
-    height: 55vh; /* Takes up 55% of screen height */
 }
 
-/* --- BOTTOM ROW: CONTROL DECK --- */
-.control-deck {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr 1fr 1fr; /* 4 Columns */
-    gap: 1rem;
+.visual-stage .section {
+    display: flex;
+    flex-direction: column;
     height: 100%;
 }
 
-/* ===== CARDS & SECTIONS ===== */
+/* Live Feed Section */
+.live-feed {
+    flex: 1;
+    background-color: #000;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #333;
+    min-height: 300px;
+}
+
+.live-feed img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.live-feed-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(37, 99, 235, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(37, 99, 235, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+    pointer-events: none;
+}
+
+/* Point Cloud Section */
+.point-cloud-container {
+    flex: 1;
+    background-color: #0a0f1a;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #333;
+    min-height: 300px;
+}
+
+#pointCloudCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* ===== CONTROL DECK - BOTTOM SECTION ===== */
+.control-deck {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+/* ===== SECTION STYLING ===== */
 .section {
     background-color: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 1rem;
+    padding: 1.25rem;
     display: flex;
     flex-direction: column;
-    overflow: hidden;
-    position: relative;
+    min-height: 350px; /* Minimum height untuk semua section */
 }
 
 .section-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 0.75rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid rgba(255,255,255,0.05);
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .section-title {
@@ -188,110 +250,99 @@ header {
     gap: 0.5rem;
 }
 
-.section-title i { color: var(--primary); }
-
-/* ===== VISUAL COMPONENTS ===== */
-.live-feed, .point-cloud-container {
-    flex: 1;
-    background-color: #000;
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    position: relative;
-    border: 1px solid #333;
+.section-title i {
+    font-size: 0.9rem;
+    color: var(--primary);
 }
 
-.live-feed img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-.live-feed-overlay {
-    position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
-    background: linear-gradient(rgba(37, 99, 235, 0.05) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(37, 99, 235, 0.05) 1px, transparent 1px);
-    background-size: 20px 20px;
-    pointer-events: none;
-}
-
-.point-cloud-controls {
-    position: absolute;
-    top: 1rem; right: 1rem;
-    display: flex; gap: 0.5rem;
-    z-index: 10;
-}
-
-.point-cloud-info {
-    position: absolute;
-    bottom: 0; left: 0; right: 0;
-    background: rgba(0,0,0,0.7);
-    padding: 0.5rem;
-    display: flex;
-    justify-content: space-between;
-    font-size: 0.75rem;
-    color: var(--text-muted);
-}
-
-/* ===== STATUS CARDS ===== */
+/* ===== STATUS GRID ===== */
 .status-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.5rem;
-    margin-bottom: 0.75rem;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 1rem;
 }
 
 .status-card {
-    background: rgba(255,255,255,0.03);
+    background: rgba(255, 255, 255, 0.05);
     padding: 0.75rem;
     border-radius: var(--radius-sm);
-    border: 1px solid rgba(255,255,255,0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .status-label {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
     margin-bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
 }
 
 .status-value {
-    font-size: 1.1rem;
-    font-weight: 700;
+    font-size: 1rem;
+    font-weight: 600;
     color: var(--text-primary);
 }
 
-.status-value.success { color: var(--success); }
-.status-value.rpm { color: var(--primary); }
-
-.status-badge {
+/* ===== BUTTONS ===== */
+.btn {
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
     display: inline-flex;
     align-items: center;
-    gap: 0.3rem;
-    padding: 0.2rem 0.5rem;
-    background: rgba(255,255,255,0.1);
-    border-radius: 4px;
-    font-size: 0.75rem;
+    justify-content: center;
+    gap: 0.5rem;
 }
 
-/* ===== PROGRESS BAR ===== */
-.progress-container {
-    background: rgba(255,255,255,0.05);
-    height: 6px;
-    border-radius: 3px;
-    overflow: hidden;
-    margin-top: 0.25rem;
-}
-
-.progress-fill {
-    height: 100%;
+.btn-primary {
     background: var(--primary);
-    width: 0%;
-    transition: width 0.3s ease;
+    color: white;
+    border: none;
 }
 
-/* ===== CONTROLS & FORMS ===== */
+.btn-primary:hover {
+    background: var(--primary-light);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.07);
+    color: var(--text-primary);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.start-scan-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 0.75rem;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+.stop-scan-btn {
+    background: var(--error);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 0.75rem;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+/* ===== FORM CONTROLS ===== */
 .form-group {
-    margin-bottom: 0.75rem;
+    margin-bottom: 1rem;
 }
 
 .form-group label {
@@ -303,11 +354,11 @@ header {
 
 .form-control {
     width: 100%;
-    background: rgba(0,0,0,0.2);
+    background: rgba(0, 0, 0, 0.2);
     border: 1px solid var(--border);
     color: var(--text-primary);
-    padding: 0.5rem;
-    border-radius: 4px;
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-sm);
     font-size: 0.85rem;
 }
 
@@ -322,79 +373,30 @@ header {
     align-items: center;
 }
 
-.input-with-unit .form-control { padding-right: 2rem; }
+.input-with-unit .form-control {
+    padding-right: 2.5rem;
+}
+
 .input-with-unit .unit {
     position: absolute;
-    right: 0.5rem;
+    right: 0.75rem;
     color: var(--text-muted);
     font-size: 0.75rem;
 }
 
-/* ===== BUTTONS ===== */
-.btn {
-    padding: 0.5rem 1rem;
-    border: none;
-    border-radius: 4px;
-    font-size: 0.85rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.2s;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    text-decoration: none;
-}
-
-.btn:disabled { opacity: 0.5; cursor: not-allowed; }
-
-.btn-primary, .start-scan-btn {
-    background: var(--primary);
-    color: white;
-    width: 100%;
-}
-.btn-primary:hover, .start-scan-btn:hover { background: var(--primary-light); }
-
-.btn-secondary {
-    background: rgba(255,255,255,0.05);
-    color: var(--text-primary);
-    border: 1px solid var(--border);
-}
-.btn-secondary:hover { background: rgba(255,255,255,0.1); }
-
-.btn-warning { background: var(--warning); color: #000; }
-.btn-success { background: var(--success); color: #000; }
-.btn-error, .stop-scan-btn { background: var(--error); color: white; width: 100%; }
-
-.btn-small { padding: 0.25rem 0.5rem; font-size: 0.75rem; }
-
-/* Control Grid for Jog Buttons */
-.control-buttons {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 0.5rem;
-    margin-top: 0.5rem;
-}
-
-.control-btn {
-    background: var(--bg-hover);
-    border: 1px solid var(--border);
-    color: var(--text-primary);
-    padding: 0.75rem;
-    border-radius: 4px;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.control-btn:hover { border-color: var(--primary); }
-
-/* Presets */
+/* ===== PRESET BUTTONS ===== */
 .preset-buttons {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 0.5rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.preset-buttons .btn {
+    font-size: 0.75rem;
+    padding: 0.5rem;
+    flex-direction: column;
+    height: 60px;
 }
 
 .active-preset {
@@ -403,14 +405,76 @@ header {
     color: white !important;
 }
 
-/* History List */
+/* ===== MANUAL CONTROL GRID ===== */
+.control-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    margin: 0.5rem 0;
+}
+
+.control-btn {
+    background: var(--bg-hover);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    padding: 0.75rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.control-btn:hover {
+    border-color: var(--primary);
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-container {
+    background: rgba(255, 255, 255, 0.05);
+    height: 6px;
+    border-radius: 3px;
+    overflow: hidden;
+    margin: 0.25rem 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--primary);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+/* ===== RANGE SLIDER ===== */
+input[type="range"] {
+    width: 100%;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+    outline: none;
+    -webkit-appearance: none;
+    margin: 0.5rem 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    background: var(--primary);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* ===== SCAN HISTORY ===== */
 .scan-history {
     flex: 1;
     overflow-y: auto;
-    background: rgba(0,0,0,0.2);
-    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: var(--radius-sm);
     padding: 0.5rem;
     max-height: 120px;
+    margin-top: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .scan-history-item {
@@ -418,45 +482,96 @@ header {
     justify-content: space-between;
     font-size: 0.75rem;
     padding: 0.4rem;
-    border-bottom: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-/* Modal */
-.modal-overlay {
-    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(0,0,0,0.8);
-    display: none; justify-content: center; align-items: center;
-    z-index: 1000;
+.empty-state {
+    font-size: 0.7rem;
+    text-align: center;
+    color: var(--text-muted);
+    padding: 0.5rem;
 }
-.modal-overlay.show { display: flex; }
+
+/* ===== MODAL ===== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
 .modal-box {
     background: var(--bg-card);
     padding: 1.5rem;
     border-radius: var(--radius);
-    text-align: center;
+    max-width: 300px;
+    width: 90%;
     border: 1px solid var(--border);
-    min-width: 300px;
-}
-.modal-icon { font-size: 2rem; margin-bottom: 1rem; color: var(--primary); }
-.modal-icon.error { color: var(--error); }
-.modal-icon.success { color: var(--success); }
-.modal-actions { display: flex; gap: 1rem; margin-top: 1.5rem; }
-
-/* Range Slider */
-input[type=range] {
-    width: 100%;
-    accent-color: var(--primary);
+    text-align: center;
 }
 
-/* Responsive */
-@media (max-width: 1024px) {
-    .dashboard-container { display: block; height: auto; }
-    .visual-stage { display: block; height: auto; }
-    .section { margin-bottom: 1rem; height: auto; }
-    .live-feed, .point-cloud-container { height: 350px; margin-bottom: 1rem; }
-    .control-deck { display: grid; grid-template-columns: 1fr 1fr; }
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1200px) {
+    .control-deck {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (max-width: 768px) {
-    .control-deck { grid-template-columns: 1fr; }
+    .visual-stage {
+        grid-template-columns: 1fr;
+    }
+    
+    .control-deck {
+        grid-template-columns: 1fr;
+    }
+    
+    .preset-buttons {
+        grid-template-columns: 1fr;
+    }
+    
+    .preset-buttons .btn {
+        height: 50px;
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    
+    .dashboard-container {
+        padding: 0.75rem;
+        margin-top: 70px;
+    }
+}
+
+/* ===== SCROLLABLE BODY ===== */
+body {
+    overflow-y: auto; /* Bisa scroll vertikal */
+    height: 100vh;
+}
+
+.dashboard-container {
+    overflow-y: visible; /* Container bisa lebih panjang dari viewport */
+    min-height: auto; /* Tidak membatasi tinggi minimum */
+    padding-bottom: 2rem; /* Ruang untuk scroll */
+}
+
+/* Pastikan semua konten terlihat */
+.control-deck {
+    min-height: 350px;
+}
+
+/* Beri ruang di bagian bawah untuk scroll yang nyaman */
+@media (min-height: 800px) {
+    .dashboard-container {
+        padding-bottom: 3rem;
+    }
 }

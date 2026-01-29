@@ -72,9 +72,9 @@ class PointCloudManager:
                     point = centered_points[i]
                     color = colors_array[i]
                     f.write(f"{point[0]:.4f} {point[1]:.4f} {point[2]:.4f} "
-                           f"{color[0]} {color[1]} {color[2]}\n")
+                            f"{color[0]} {color[1]} {color[2]}\n")
             
-            print(f"✅ Point cloud saved: {filename} ({len(points_3d)} points)")
+            print(f"Point cloud saved: {filename} ({len(points_3d)} points)")
             
             # Also save as NPZ for faster loading
             npz_path = os.path.join(self.folder, f"{scan_name}.npz")
@@ -88,7 +88,7 @@ class PointCloudManager:
             return filename
             
         except Exception as e:
-            print(f"❌ Failed to save point cloud: {e}")
+            print(f"Failed to save point cloud: {e}")
             return None
     
     def load_scan(self, filename, max_points=None):
@@ -98,7 +98,7 @@ class PointCloudManager:
         filepath = os.path.join(self.folder, filename)
         
         if not os.path.exists(filepath):
-            print(f"❌ File not found: {filepath}")
+            print(f"File not found: {filepath}")
             return []
         
         try:
@@ -158,7 +158,7 @@ class PointCloudManager:
             return result
             
         except Exception as e:
-            print(f"❌ Failed to load point cloud: {e}")
+            print(f"Failed to load point cloud: {e}")
             return []
     
     def get_scan_info(self, filename):
@@ -201,7 +201,7 @@ class PointCloudManager:
             }
             
         except Exception as e:
-            print(f"❌ Failed to get scan info: {e}")
+            print(f"Failed to get scan info: {e}")
             return None
     
     def export_to_obj(self, ply_filename, obj_filename=None):
@@ -236,11 +236,11 @@ class PointCloudManager:
                         r, g, b = point[3:6]
                         f.write(f"# vc {i} {r} {g} {b}\n")
             
-            print(f"✅ Exported to OBJ: {obj_filename}")
+            print(f"Exported to OBJ: {obj_filename}")
             return obj_filename
             
         except Exception as e:
-            print(f"❌ Failed to export to OBJ: {e}")
+            print(f"Failed to export to OBJ: {e}")
             return None
     
     def filter_point_cloud(self, points, method='statistical', params=None):

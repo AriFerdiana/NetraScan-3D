@@ -5,13 +5,13 @@ def list_ports():
     """
     Test koneksi kamera dari index 0 sampai 3.
     """
-    print("🔍 SEDANG MENCARI KAMERA (Scanning Index 0 - 3)...")
+    print("SEDANG MENCARI KAMERA (Scanning Index 0 - 3)...")
     print("==================================================")
 
     available_ports = []
 
     for index in range(7):
-        print(f"\n🎥 Testing Index [{index}]...")
+        print(f"\nTesting Index [{index}]...")
         
         # Coba buka kamera. 
         # cv2.CAP_DSHOW sangat penting di Windows agar kamera eksternal cepat terdeteksi
@@ -20,7 +20,7 @@ def list_ports():
         if cap.isOpened():
             ret, frame = cap.read()
             if ret:
-                print(f"   ✅ BERHASIL! Kamera terdeteksi di Index {index}")
+                print(f"   BERHASIL! Kamera terdeteksi di Index {index}")
                 print(f"   Resolution: {cap.get(cv2.CAP_PROP_FRAME_WIDTH)}x{cap.get(cv2.CAP_PROP_FRAME_HEIGHT)}")
                 available_ports.append(index)
                 
@@ -38,9 +38,9 @@ def list_ports():
                 
                 cv2.destroyAllWindows()
             else:
-                print("   ⚠️ Terbuka tapi layar hitam (Mungkin sedang dipakai aplikasi lain?)")
+                print("   Terbuka tapi layar hitam (Mungkin sedang dipakai aplikasi lain?)")
         else:
-            print("   ❌ Tidak ada kamera di index ini.")
+            print("   Tidak ada kamera di index ini.")
         
         cap.release()
 

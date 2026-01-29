@@ -1,0 +1,153 @@
+2026-01-29 11:36:13,071 - 3DScanner - INFO - ============================================================
+2026-01-29 11:36:13,071 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-29 11:36:13,072 - 3DScanner - INFO - ============================================================
+2026-01-29 11:36:31,674 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-29 11:36:31,675 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-29 11:37:19,690 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:19] "GET / HTTP/1.1" 200 -
+2026-01-29 11:37:19,965 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:19] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:37:20,002 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:20] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-29 11:37:20,149 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:20] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-29 11:37:20,169 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:20] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-29 11:37:20,260 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:20] "GET /socket.io/?EIO=4&transport=polling&t=Pm82g3z HTTP/1.1" 200 -
+2026-01-29 11:37:20,624 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:20] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:37:20,634 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:20] "GET /socket.io/?EIO=4&transport=polling&t=Pm82g9q&sid=zWsUopf2ZkZw4R5gAAAA HTTP/1.1" 200 -
+2026-01-29 11:37:20,707 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:20] "GET /socket.io/?EIO=4&transport=polling&t=Pm82gA4&sid=zWsUopf2ZkZw4R5gAAAA HTTP/1.1" 200 -
+2026-01-29 11:37:20,711 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-29 11:37:37,788 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:37] "POST /socket.io/?EIO=4&transport=polling&t=Pm82g9m&sid=zWsUopf2ZkZw4R5gAAAA HTTP/1.1" 200 -
+2026-01-29 11:37:54,768 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:37:54] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 11:40:11,410 - 3DScanner - INFO - ============================================================
+2026-01-29 11:40:11,412 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-29 11:40:11,413 - 3DScanner - INFO - ============================================================
+2026-01-29 11:40:29,914 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-29 11:40:29,915 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-29 11:40:30,012 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "GET / HTTP/1.1" 200 -
+2026-01-29 11:40:30,127 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:40:30,283 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-29 11:40:30,357 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-29 11:40:30,435 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-29 11:40:30,472 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "GET /socket.io/?EIO=4&transport=polling&t=Pm83OW1 HTTP/1.1" 200 -
+2026-01-29 11:40:30,569 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:40:30,585 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "GET /socket.io/?EIO=4&transport=polling&t=Pm83OXm&sid=RDp6itDz6pgaNSXQAAAA HTTP/1.1" 200 -
+2026-01-29 11:40:30,607 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:30] "GET /socket.io/?EIO=4&transport=polling&t=Pm83OX-&sid=RDp6itDz6pgaNSXQAAAA HTTP/1.1" 200 -
+2026-01-29 11:40:47,814 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:40:47] "POST /socket.io/?EIO=4&transport=polling&t=Pm83OXl&sid=RDp6itDz6pgaNSXQAAAA HTTP/1.1" 200 -
+2026-01-29 11:41:04,840 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:41:04] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 11:46:31,579 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:31] "GET /socket.io/?EIO=4&transport=websocket&sid=RDp6itDz6pgaNSXQAAAA HTTP/1.1" 200 -
+2026-01-29 11:46:31,601 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:31] "GET / HTTP/1.1" 200 -
+2026-01-29 11:46:31,710 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:31] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-29 11:46:31,725 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:31] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:46:31,842 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:31] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-29 11:46:31,846 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:31] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-29 11:46:31,930 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:31] "GET /socket.io/?EIO=4&transport=polling&t=Pm84mlp HTTP/1.1" 200 -
+2026-01-29 11:46:32,015 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:32] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:46:32,030 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:32] "GET /socket.io/?EIO=4&transport=polling&t=Pm84mnL&sid=NszZ3Th6QE7VcTdbAAAC HTTP/1.1" 200 -
+2026-01-29 11:46:32,044 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:32] "GET /socket.io/?EIO=4&transport=polling&t=Pm84mnb&sid=NszZ3Th6QE7VcTdbAAAC HTTP/1.1" 200 -
+2026-01-29 11:46:32,048 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-29 11:46:49,205 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:46:49] "POST /socket.io/?EIO=4&transport=polling&t=Pm84mnJ&sid=NszZ3Th6QE7VcTdbAAAC HTTP/1.1" 200 -
+2026-01-29 11:47:04,593 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /socket.io/?EIO=4&transport=websocket&sid=NszZ3Th6QE7VcTdbAAAC HTTP/1.1" 200 -
+2026-01-29 11:47:04,612 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET / HTTP/1.1" 200 -
+2026-01-29 11:47:04,711 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-29 11:47:04,725 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-29 11:47:04,730 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:47:04,764 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-29 11:47:04,822 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /socket.io/?EIO=4&transport=polling&t=Pm84unm HTTP/1.1" 200 -
+2026-01-29 11:47:04,931 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:47:04,968 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /socket.io/?EIO=4&transport=polling&t=Pm84upy&sid=6NmAqlWjJz8fmhO0AAAE HTTP/1.1" 200 -
+2026-01-29 11:47:04,998 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:04] "GET /socket.io/?EIO=4&transport=polling&t=Pm84uqT&sid=6NmAqlWjJz8fmhO0AAAE HTTP/1.1" 200 -
+2026-01-29 11:47:05,005 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-29 11:47:06,235 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:06] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 11:47:22,114 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:22] "POST /socket.io/?EIO=4&transport=polling&t=Pm84upv&sid=6NmAqlWjJz8fmhO0AAAE HTTP/1.1" 200 -
+2026-01-29 11:47:39,107 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:47:39] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 11:48:26,296 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /socket.io/?EIO=4&transport=websocket&sid=6NmAqlWjJz8fmhO0AAAE HTTP/1.1" 200 -
+2026-01-29 11:48:26,324 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET / HTTP/1.1" 200 -
+2026-01-29 11:48:26,408 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-29 11:48:26,413 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-29 11:48:26,429 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-29 11:48:26,475 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:48:26,542 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /socket.io/?EIO=4&transport=polling&t=Pm85Ckf HTTP/1.1" 200 -
+2026-01-29 11:48:26,663 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:48:26,683 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /socket.io/?EIO=4&transport=polling&t=Pm85Cmk&sid=s5CWteaII9ejgA7vAAAG HTTP/1.1" 200 -
+2026-01-29 11:48:26,710 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-29 11:48:26,731 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:26] "GET /socket.io/?EIO=4&transport=polling&t=Pm85Cn3&sid=s5CWteaII9ejgA7vAAAG HTTP/1.1" 200 -
+2026-01-29 11:48:43,845 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:48:43] "POST /socket.io/?EIO=4&transport=polling&t=Pm85Cmh&sid=s5CWteaII9ejgA7vAAAG HTTP/1.1" 200 -
+2026-01-29 11:49:00,857 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:00] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 11:49:28,666 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:28] "GET /socket.io/?EIO=4&transport=websocket&sid=s5CWteaII9ejgA7vAAAG HTTP/1.1" 200 -
+2026-01-29 11:49:28,685 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:28] "GET / HTTP/1.1" 200 -
+2026-01-29 11:49:28,800 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:28] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-29 11:49:28,821 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:28] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-29 11:49:28,856 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:28] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-29 11:49:28,869 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:28] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:49:28,956 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:28] "GET /socket.io/?EIO=4&transport=polling&t=Pm85Rzd HTTP/1.1" 200 -
+2026-01-29 11:49:29,043 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:29] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:49:29,087 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:29] "GET /socket.io/?EIO=4&transport=polling&t=Pm85R_p&sid=iTJxxWqdeMd2_wKdAAAI HTTP/1.1" 200 -
+2026-01-29 11:49:29,097 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-29 11:49:29,099 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:29] "GET /socket.io/?EIO=4&transport=polling&t=Pm85S04&sid=iTJxxWqdeMd2_wKdAAAI HTTP/1.1" 200 -
+2026-01-29 11:49:46,276 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:49:46] "POST /socket.io/?EIO=4&transport=polling&t=Pm85R_o&sid=iTJxxWqdeMd2_wKdAAAI HTTP/1.1" 200 -
+2026-01-29 11:50:03,239 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:50:03] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 11:51:39,817 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:39] "GET /socket.io/?EIO=4&transport=websocket&sid=iTJxxWqdeMd2_wKdAAAI HTTP/1.1" 200 -
+2026-01-29 11:51:39,846 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:39] "GET / HTTP/1.1" 200 -
+2026-01-29 11:51:39,961 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:39] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-29 11:51:39,963 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:39] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-29 11:51:39,987 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:39] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-29 11:51:40,028 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:40] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:51:40,081 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:40] "GET /socket.io/?EIO=4&transport=polling&t=Pm85x-g HTTP/1.1" 200 -
+2026-01-29 11:51:40,216 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:40] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:51:40,273 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:40] "GET /socket.io/?EIO=4&transport=polling&t=Pm85y1O&sid=Bq5OrBbahy5wzGAyAAAK HTTP/1.1" 200 -
+2026-01-29 11:51:40,282 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-29 11:51:56,883 - 3DScanner - INFO - Motor control: home
+2026-01-29 11:51:57,458 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:51:57] "POST /socket.io/?EIO=4&transport=polling&t=Pm85y1M&sid=Bq5OrBbahy5wzGAyAAAK HTTP/1.1" 200 -
+2026-01-29 11:52:13,909 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:52:13] "POST /api/control HTTP/1.1" 200 -
+2026-01-29 11:52:14,422 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:52:14] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 11:55:56,049 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /socket.io/?EIO=4&transport=websocket&sid=Bq5OrBbahy5wzGAyAAAK HTTP/1.1" 200 -
+2026-01-29 11:55:56,071 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET / HTTP/1.1" 200 -
+2026-01-29 11:55:56,176 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-29 11:55:56,234 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-29 11:55:56,252 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:55:56,260 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-29 11:55:56,350 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /socket.io/?EIO=4&transport=polling&t=Pm86wYs HTTP/1.1" 200 -
+2026-01-29 11:55:56,496 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:55:56,550 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /socket.io/?EIO=4&transport=polling&t=Pm86wbx&sid=IXpu0qjfso2is08LAAAM HTTP/1.1" 200 -
+2026-01-29 11:55:56,576 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-29 11:55:56,582 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:55:56] "GET /socket.io/?EIO=4&transport=polling&t=Pm86wcH&sid=IXpu0qjfso2is08LAAAM HTTP/1.1" 200 -
+2026-01-29 11:56:13,752 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:56:13] "POST /socket.io/?EIO=4&transport=polling&t=Pm86wbu&sid=IXpu0qjfso2is08LAAAM HTTP/1.1" 200 -
+2026-01-29 11:56:30,785 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:56:30] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 11:58:59,999 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:58:59] "GET /socket.io/?EIO=4&transport=websocket&sid=IXpu0qjfso2is08LAAAM HTTP/1.1" 200 -
+2026-01-29 11:59:00,027 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "GET / HTTP/1.1" 200 -
+2026-01-29 11:59:00,133 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-01-29 11:59:00,162 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "GET /static/js/visualizer.js HTTP/1.1" 200 -
+2026-01-29 11:59:00,178 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-01-29 11:59:00,185 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 11:59:00,343 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "GET /socket.io/?EIO=4&transport=polling&t=Pm87dTn HTTP/1.1" 200 -
+2026-01-29 11:59:00,506 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 11:59:00,567 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "GET /socket.io/?EIO=4&transport=polling&t=Pm87dX4&sid=WipF_TsLuKcgeC-2AAAO HTTP/1.1" 200 -
+2026-01-29 11:59:00,616 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-29 11:59:17,821 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:17] "POST /socket.io/?EIO=4&transport=polling&t=Pm87dX1&sid=WipF_TsLuKcgeC-2AAAO HTTP/1.1" 200 -
+2026-01-29 11:59:34,846 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 11:59:34] "GET /api/system/status HTTP/1.1" 200 -
+2026-01-29 12:10:31,474 - 3DScanner - INFO - ============================================================
+2026-01-29 12:10:31,475 - 3DScanner - INFO - 3D Scanner Logging Initialized
+2026-01-29 12:10:31,476 - 3DScanner - INFO - ============================================================
+2026-01-29 12:10:50,029 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.247:5000
+2026-01-29 12:10:50,029 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-01-29 12:10:54,194 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:54] "GET /socket.io/?EIO=4&transport=polling&t=Pm8ALlh HTTP/1.1" 200 -
+2026-01-29 12:10:54,211 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:54] "GET /socket.io/?EIO=4&transport=polling&t=Pm8ALly&sid=2xkHqO9Jg0fb0b9hAAAA HTTP/1.1" 200 -
+2026-01-29 12:10:58,382 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:58] "GET / HTTP/1.1" 200 -
+2026-01-29 12:10:58,403 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:58] "GET /socket.io/?EIO=4&transport=websocket&sid=2xkHqO9Jg0fb0b9hAAAA HTTP/1.1" 200 -
+2026-01-29 12:10:58,473 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:58] "GET /video_feed HTTP/1.1" 200 -
+2026-01-29 12:10:58,783 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-01-29 12:10:58,788 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:58] "[36mGET /static/js/visualizer.js HTTP/1.1[0m" 304 -
+2026-01-29 12:10:58,800 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:58] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-01-29 12:10:58,849 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:58] "GET /socket.io/?EIO=4&transport=polling&t=Pm8AMuF HTTP/1.1" 200 -
+2026-01-29 12:10:58,993 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:58] "GET /api/scan/history HTTP/1.1" 200 -
+2026-01-29 12:10:59,008 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:59] "GET /socket.io/?EIO=4&transport=polling&t=Pm8AMws&sid=r6Ds6QMBsh_lRyNpAAAC HTTP/1.1" 200 -
+2026-01-29 12:10:59,022 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:10:59] "GET /socket.io/?EIO=4&transport=polling&t=Pm8AMx7&sid=r6Ds6QMBsh_lRyNpAAAC HTTP/1.1" 200 -
+2026-01-29 12:11:11,411 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:11:11] "POST /socket.io/?EIO=4&transport=polling&t=Pm8ALlt&sid=2xkHqO9Jg0fb0b9hAAAA HTTP/1.1" 200 -
+2026-01-29 12:11:16,175 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:11:16] "POST /socket.io/?EIO=4&transport=polling&t=Pm8AMwq&sid=r6Ds6QMBsh_lRyNpAAAC HTTP/1.1" 200 -
+2026-01-29 12:11:33,161 - werkzeug - INFO - 127.0.0.1 - - [29/Jan/2026 12:11:33] "GET /api/system/status HTTP/1.1" 200 -

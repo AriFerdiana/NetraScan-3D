@@ -28,7 +28,7 @@ class CalibrationManager:
         self.dist_coeffs = dist_coeffs
         self.laser_plane = laser_params
         self.calibrated = True
-        print("✅ Calibration data updated")
+        print("Calibration data updated")
     
     def set_parameters(self, focal_length, baseline, laser_angle):
         """Manually set calibration parameters"""
@@ -41,7 +41,7 @@ class CalibrationManager:
         self.laser_plane[0] = np.sin(angle_rad)
         self.laser_plane[2] = np.cos(angle_rad)
         
-        print(f"📐 Manual calibration: f={focal_length}, b={baseline}, θ={laser_angle}°")
+        print(f"Manual calibration: f={focal_length}, b={baseline}, θ={laser_angle}°")
     
     def triangulate(self, points_2d, turntable_angle_deg):
         """
@@ -118,7 +118,7 @@ class CalibrationManager:
         with open(filepath, 'w') as f:
             json.dump(data, f, indent=2)
         
-        print(f"💾 Calibration saved to {filepath}")
+        print(f"Calibration saved to {filepath}")
         return filepath
     
     def load_calibration(self, directory):
@@ -135,7 +135,7 @@ class CalibrationManager:
             self.center_offset = np.array(data["center_offset"], dtype=np.float32)
             self.calibrated = data["calibrated"]
             
-            print(f"📂 Calibration loaded from {filepath}")
+            print(f"Calibration loaded from {filepath}")
             return True
         
         return False
@@ -160,7 +160,7 @@ class CalibrationManager:
             "center_offset": self.center_offset.tolist(),
             "calibrated": self.calibrated,
             "image_center": [float(self.camera_matrix[0, 2]), 
-                           float(self.camera_matrix[1, 2])]
+                             float(self.camera_matrix[1, 2])]
         }
     
     def compute_reprojection_error(self, test_points_3d, test_points_2d):

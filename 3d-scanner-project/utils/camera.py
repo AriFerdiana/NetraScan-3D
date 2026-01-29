@@ -13,7 +13,7 @@ class Camera:
         self.last_time = time.time()
         self.camera_index = index
         
-        print(f"🔍 Trying to open camera index {index}...")
+        print(f"Trying to open camera index {index}...")
         
         # Try different camera backends
         backends = [
@@ -28,7 +28,7 @@ class Camera:
                 print(f"  Testing backend {backend}...")
                 self.cap = cv2.VideoCapture(index, backend)
                 if self.cap.isOpened():
-                    print(f"✅ Camera opened with backend {backend}")
+                    print(f"Camera opened with backend {backend}")
                     break
                 else:
                     self.cap.release()
@@ -37,14 +37,14 @@ class Camera:
                 continue
         
         if self.cap is None or not self.cap.isOpened():
-            print(f"❌ ERROR: Cannot open camera index {index}")
-            print("   Trying default backend...")
+            print(f"ERROR: Cannot open camera index {index}")
+            print("  Trying default backend...")
             self.cap = cv2.VideoCapture(index)
             
             if not self.cap.isOpened():
-                raise RuntimeError(f"❌ Cannot open camera index {index}")
+                raise RuntimeError(f"Cannot open camera index {index}")
             else:
-                print("✅ Camera opened with default backend")
+                print("Camera opened with default backend")
         
         # Configure camera
         self.cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
@@ -59,25 +59,25 @@ class Camera:
         height = int(self.cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
         fps = int(self.cap.get(cv2.CAP_PROP_FPS))
         
-        print(f"📷 Camera initialized:")
-        print(f"   Resolution: {width}x{height}")
-        print(f"   FPS: {fps}")
-        print(f"   Index: {index}")
+        print(f"Camera initialized:")
+        print(f"  Resolution: {width}x{height}")
+        print(f"  FPS: {fps}")
+        print(f"  Index: {index}")
         
         # Start frame capture thread
         self.capture_thread = threading.Thread(target=self._capture_frames, daemon=True)
         self.capture_thread.start()
         
         # Wait for first frame
-        print("🔄 Waiting for first frame...")
+        print("Waiting for first frame...")
         start_time = time.time()
         while self.frame_buffer is None and time.time() - start_time < 5:
             time.sleep(0.1)
         
         if self.frame_buffer is None:
-            print("⚠️ Warning: No frames received from camera")
+            print("Warning: No frames received from camera")
         else:
-            print("✅ Camera stream ready")
+            print("Camera stream ready")
     
     def _capture_frames(self):
         """Background thread to continuously capture frames"""
@@ -103,7 +103,7 @@ class Camera:
                         else:
                             consecutive_failures += 1
                             if consecutive_failures >= max_failures:
-                                print("⚠️ Multiple frame capture failures")
+                                print("Multiple frame capture failures")
                                 self._reinitialize_camera()
                                 consecutive_failures = 0
                     else:
@@ -117,7 +117,7 @@ class Camera:
     
     def _reinitialize_camera(self):
         """Try to reinitialize camera"""
-        print("🔄 Attempting to reinitialize camera...")
+        print("Attempting to reinitialize camera...")
         
         # Release old capture
         if self.cap:
@@ -130,10 +130,10 @@ class Camera:
             if self.cap.isOpened():
                 self.cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
                 self.cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
-                print("✅ Camera reinitialized")
+                print("Camera reinitialized")
                 return True
         except Exception as e:
-            print(f"❌ Camera reinitialization failed: {e}")
+            print(f"Camera reinitialization failed: {e}")
         
         return False
     
@@ -157,7 +157,7 @@ class Camera:
                 
                 # Encode as JPEG
                 ret, buffer = cv2.imencode('.jpg', frame, 
-                                          [cv2.IMWRITE_JPEG_QUALITY, 70])
+                                         [cv2.IMWRITE_JPEG_QUALITY, 70])
                 if ret:
                     frame_bytes = buffer.tobytes()
                     yield (b'--frame\r\n'
@@ -212,4 +212,4 @@ class Camera:
         
         if self.cap and self.cap.isOpened():
             self.cap.release()
-            print("📷 Camera released")
+            print("Camera released")

@@ -34,7 +34,7 @@ socketio = SocketIO(app,
 
 # ================= CONFIGURATION =================
 ESP32_IP = "192.168.1.202"
-STEPS_PER_ROTATION = 3200
+STEPS_PER_ROTATION = 10000
 SCAN_DATA_DIR = "scan_data"
 CALIBRATION_DIR = "calibration_data"
 
