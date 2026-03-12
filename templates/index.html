@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PiScanner 3D — Controller</title>
+    <meta name="description" content="3D Scanner Controller — Stepper, Camera & Laser">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <div class="logo-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+                    <line x1="12" y1="22" x2="12" y2="15.5"/>
+                    <polyline points="22 8.5 12 15.5 2 8.5"/>
+                    <polyline points="2 15.5 12 8.5 22 15.5"/>
+                    <line x1="12" y1="2" x2="12" y2="8.5"/>
+                </svg>
+            </div>
+            <div>
+                <h1>PiScanner <span class="version-tag">3D</span></h1>
+                <p class="subtitle">Stepper · Camera · Laser</p>
+            </div>
+        </div>
+        <div class="header-right">
+            <span class="badge" id="statusBadge">
+                <span class="pulse-dot"></span>
+                System Ready
+            </span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Camera Preview Card -->
+        <section class="card">
+            <div class="card-header">
+                <div class="card-icon">📷</div>
+                <h2>Camera Preview</h2>
+                <span class="badge badge-sm" id="cameraStatus">Live</span>
+            </div>
+            <div class="video-wrapper">
+                <img src="http://{{ raspi_ip }}:5000/video_feed" class="video-feed" id="cameraFeed" alt="Camera Feed">
+                <div class="video-overlay" id="videoOverlay">
+                    <div class="overlay-text">Camera tidak tersedia</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scan Control Card -->
+        <section class="card">
+            <div class="card-header">
+                <div class="card-icon">🔬</div>
+                <h2>Scan Control</h2>
+            </div>
+
+            <!-- Status Display -->
+            <div class="status-panel">
+                <div class="stat-grid">
+                    <div class="stat-item">
+                        <span class="stat-label">Progress</span>
+                        <span class="stat-value" id="progressPercent">0%</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Posisi</span>
+                        <span class="stat-value" id="currentAngle">0°</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Frame</span>
+                        <span class="stat-value" id="frameCount">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Status</span>
+                        <span class="stat-value stat-status" id="scanStatusText">Idle</span>
+                    </div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="scanProgress"></div>
+                    </div>
+                    <span class="progress-text" id="progressDetail">0 / 360</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="button-group">
+                <button id="btnStartScan" class="btn btn-primary btn-lg" onclick="startScan()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 3 19 12 5 21 5 3"/>
+                    </svg>
+                    Start Scan
+                </button>
+                <button id="btnStopScan" class="btn btn-danger btn-lg" onclick="stopScan()" disabled>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="6" y="6" width="12" height="12" rx="1"/>
+                    </svg>
+                    Cancel
+                </button>
+            </div>
+        </section>
+
+        <!-- Quick Controls Card -->
+        <section class="card card-sm">
+            <div class="card-header">
+                <div class="card-icon">⚙️</div>
+                <h2>Quick Controls</h2>
+            </div>
+            <div class="button-group compact">
+                <button class="btn btn-secondary" onclick="homeMotor()">🏠 Home</button>
+                <button class="btn btn-secondary" onclick="testMotor()">🔄 Test Motor</button>
+                <button class="btn btn-secondary" onclick="toggleLaser()" id="btnLaser">🔴 Laser ON</button>
+            </div>
+        </section>
+
+        <!-- Log Panel -->
+        <section class="card card-sm">
+            <div class="card-header">
+                <div class="card-icon">📋</div>
+                <h2>Activity Log</h2>
+                <button class="btn btn-ghost btn-sm" onclick="clearLog()">Clear</button>
+            </div>
+            <div class="log-container" id="logContainer">
+                <div class="log-entry log-info">System initialized. Ready to scan.</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>PiScanner 3D v1.0 — Raspberry Pi Zero</p>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+</body>
+
+</html>
