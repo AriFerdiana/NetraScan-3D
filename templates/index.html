@@ -1,147 +1,328 @@
 <!DOCTYPE html>
-<html lang="id">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PiScanner 3D — Controller</title>
-    <meta name="description" content="3D Scanner Controller — Stepper, Camera & Laser">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/static/css/style.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+    <title>NetraScan 3D Control Center</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
-
 <body>
-    <!-- Header -->
     <header>
-        <div class="header-left">
-            <div class="logo-icon">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
-                    <line x1="12" y1="22" x2="12" y2="15.5"/>
-                    <polyline points="22 8.5 12 15.5 2 8.5"/>
-                    <polyline points="2 15.5 12 8.5 22 15.5"/>
-                    <line x1="12" y1="2" x2="12" y2="8.5"/>
-                </svg>
-            </div>
-            <div>
-                <h1>PiScanner <span class="version-tag">3D</span></h1>
-                <p class="subtitle">Stepper · Camera · Laser</p>
+        <div class="logo">
+            <div class="logo-icon"><i class="fas fa-cube"></i></div>
+            <div class="logo-text">
+                <h1>NetraScan 3D Control Center</h1>
+                <p>3D Slit Scanner</p>
             </div>
         </div>
-        <div class="header-right">
-            <span class="badge" id="statusBadge">
-                <span class="pulse-dot"></span>
-                System Ready
-            </span>
+        <div class="connection-status">
+            <div class="status-indicator" id="statusIndicator"></div>
+            <span class="status-text" id="statusText">Connecting...</span>
         </div>
     </header>
 
-    <!-- Main Content -->
-    <main>
-        <!-- Camera Preview Card -->
-        <section class="card">
-            <div class="card-header">
-                <div class="card-icon">📷</div>
-                <h2>Camera Preview</h2>
-                <span class="badge badge-sm" id="cameraStatus">Live</span>
-            </div>
-            <div class="video-wrapper">
-                <img src="http://{{ raspi_ip }}:5000/video_feed" class="video-feed" id="cameraFeed" alt="Camera Feed">
-                <div class="video-overlay" id="videoOverlay">
-                    <div class="overlay-text">Camera tidak tersedia</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Scan Control Card -->
-        <section class="card">
-            <div class="card-header">
-                <div class="card-icon">🔬</div>
-                <h2>Scan Control</h2>
-            </div>
-
-            <!-- Status Display -->
-            <div class="status-panel">
-                <div class="stat-grid">
-                    <div class="stat-item">
-                        <span class="stat-label">Progress</span>
-                        <span class="stat-value" id="progressPercent">0%</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-label">Posisi</span>
-                        <span class="stat-value" id="currentAngle">0°</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-label">Frame</span>
-                        <span class="stat-value" id="frameCount">0</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-label">Status</span>
-                        <span class="stat-value stat-status" id="scanStatusText">Idle</span>
+    <div class="dashboard-container">
+        
+        <div class="visual-stage">
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title"><i class="fas fa-video"></i> Live Camera Feed</div>
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <button class="btn btn-warning btn-small" id="laserToggleBtnTop" style="padding: 0.3rem 0.8rem; font-weight: bold;"><i class="fas fa-lightbulb"></i> Test Laser</button>
+                        <label class="checkbox-item" style="font-size: 0.8rem; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                            <input type="checkbox" id="toggleLaserOverlay"> Show Laser
+                        </label>
                     </div>
                 </div>
-
-                <!-- Progress Bar -->
-                <div class="progress-container">
-                    <div class="progress-bar">
-                        <div class="progress-fill" id="scanProgress"></div>
+                <div class="live-feed">
+                    <img src="/video_feed" id="videoStream" alt="Camera Stream">
+                    <img src="" id="laserFeed" alt="Laser Overlay" style="display: none;">
+                    <div class="live-feed-overlay"></div>
+                </div>
+                <div class="mt-2 flex justify-between items-center" style="margin-top: 0.5rem;">
+                    <div class="status-label">
+                        <i class="fas fa-circle text-success"></i>
+                        <span id="laserPoints">0</span> points detected
                     </div>
-                    <span class="progress-text" id="progressDetail">0 / 360</span>
                 </div>
             </div>
 
-            <!-- Action Buttons -->
-            <div class="button-group">
-                <button id="btnStartScan" class="btn btn-primary btn-lg" onclick="startScan()">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <polygon points="5 3 19 12 5 21 5 3"/>
-                    </svg>
-                    Start Scan
-                </button>
-                <button id="btnStopScan" class="btn btn-danger btn-lg" onclick="stopScan()" disabled>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <rect x="6" y="6" width="12" height="12" rx="1"/>
-                    </svg>
-                    Cancel
-                </button>
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title"><i class="fas fa-cube"></i> Point Cloud Preview</div>
+                    <div class="point-cloud-controls">
+                        <button class="btn btn-secondary btn-small" onclick="pointCloudVisualizer.resetView()">
+                            <i class="fas fa-home"></i>
+                        </button>
+                        <button class="btn btn-secondary btn-small" onclick="pointCloudVisualizer.exportScreenshot()">
+                            <i class="fas fa-camera"></i>
+                        </button>
+                    </div>
+                </div>
+                <div id="pointCloudCanvas" class="point-cloud-container"></div>
+                <div id="pointCloudInfo" class="point-cloud-info">
+                    <span><i class="fas fa-cube"></i> <span id="pointCloudCount">Points: 0</span></span>
+                    <span><i class="fas fa-arrows-alt-h"></i> Drag to rotate</span>
+                </div>
             </div>
-        </section>
+        </div>
 
-        <!-- Quick Controls Card -->
-        <section class="card card-sm">
-            <div class="card-header">
-                <div class="card-icon">⚙️</div>
-                <h2>Quick Controls</h2>
+        <div class="control-deck">
+            
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title"><i class="fas fa-microchip"></i> Status</div>
+                </div>
+                <div class="status-grid">
+                    <div class="status-card">
+                        <div class="status-label">Camera</div>
+                        <div class="status-value success" id="cameraStatusValue">--</div>
+                    </div>
+                    <div class="status-card">
+                        <div class="status-label">Stepper</div>
+                        <div class="status-badge" id="motorStatus">Ready</div>
+                    </div>
+                    <div class="status-card">
+                        <div class="status-label">Points</div>
+                        <div class="status-value rpm" id="pointCount">0</div>
+                    </div>
+                    <div class="status-card">
+                        <div class="status-label">Angle</div>
+                        <div class="status-value" id="currentAngle">0°</div>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="status-label">Scan Progress</div>
+                    <div class="progress-container">
+                        <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                    </div>
+                    <div class="flex justify-between" style="font-size: 0.75rem; margin-top: 0.2rem; color: var(--text-muted);">
+                        <span id="progressValue">0%</span>
+                        <span id="timeElapsed">0s</span>
+                    </div>
+                </div>
             </div>
-            <div class="button-group compact">
-                <button class="btn btn-secondary" onclick="homeMotor()">🏠 Home</button>
-                <button class="btn btn-secondary" onclick="testMotor()">🔄 Test Motor</button>
-                <button class="btn btn-secondary" onclick="toggleLaser()" id="btnLaser">🔴 Laser ON</button>
-            </div>
-        </section>
 
-        <!-- Log Panel -->
-        <section class="card card-sm">
-            <div class="card-header">
-                <div class="card-icon">📋</div>
-                <h2>Activity Log</h2>
-                <button class="btn btn-ghost btn-sm" onclick="clearLog()">Clear</button>
-            </div>
-            <div class="log-container" id="logContainer">
-                <div class="log-entry log-info">System initialized. Ready to scan.</div>
-            </div>
-        </section>
-    </main>
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title"><i class="fas fa-sliders-h"></i> Configuration</div>
+                </div>
+                
+                <div class="preset-buttons">
+                    <button class="btn btn-secondary preset-btn" data-angle="10"><i class="fas fa-bolt"></i> Fast</button>
+                    <button class="btn btn-secondary preset-btn active-preset" data-angle="5"><i class="fas fa-tachometer-alt"></i> Med</button>
+                    <button class="btn btn-secondary preset-btn" data-angle="2.5"><i class="fas fa-search"></i> Slow</button>
+                </div>
 
-    <!-- Footer -->
-    <footer>
-        <p>PiScanner 3D v1.0 — Raspberry Pi Zero</p>
-    </footer>
+                <div class="form-group">
+                    <label>Resolution</label>
+                    <select id="stepAngle" class="form-control">
+                        <option value="10.0">Fast (10° / step)</option>
+                        <option value="5.0" selected>Medium (5° / step)</option>
+                        <option value="2.5">Slow (2.5° / step)</option>
+                    </select>
+                </div>
 
-    <script src="/static/js/main.js"></script>
+                <div class="form-group">
+                    <label>Mode & Range</label>
+                    <div class="flex gap-1">
+                        <select id="scanMode" class="form-control">
+                            <option value="full">Full 360°</option>
+                            <option value="partial">Partial</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div id="scanRange" style="display: none;" class="mb-2">
+                    <div class="flex gap-1">
+                        <input type="number" id="startAngle" class="form-control" placeholder="Start" value="0">
+                        <input type="number" id="endAngle" class="form-control" placeholder="End" value="360">
+                    </div>
+                </div>
+
+                <input type="text" id="scanName" class="form-control" placeholder="Scan Name..." style="margin-bottom: 0.5rem;">
+
+                <div class="scan-control">
+                    <button class="start-scan-btn" id="startScanBtn"><i class="fas fa-play"></i> Start Scan</button>
+                    <button class="stop-scan-btn" id="stopScanBtn" style="display: none;"><i class="fas fa-stop"></i> Stop</button>
+                    
+                    <div class="flex gap-1" style="margin-top: 0.25rem;">
+                        <button class="btn btn-warning flex-1" id="pauseScanBtn" style="display: none;"><i class="fas fa-pause"></i> Pause</button>
+                        <button class="btn btn-success flex-1" id="resumeScanBtn" style="display: none;"><i class="fas fa-play"></i> Resume</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title"><i class="fas fa-gamepad"></i> Manual Control</div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Target Angle</label>
+                    <div class="input-with-unit">
+                        <input type="number" id="targetAngle" class="form-control" value="0">
+                        <span class="unit">°</span>
+                    </div>
+                </div>
+
+                <div class="flex gap-1 mb-2">
+                    <button class="btn btn-secondary flex-1" id="moveToBtn">Move</button>
+                    <button class="btn btn-secondary flex-1" id="homeBtn">Home</button>
+                    <button class="btn btn-warning flex-1" id="laserToggleBtn"><i class="fas fa-magic"></i> Laser</button>
+                </div>
+
+                <div class="control-buttons">
+                    <button class="control-btn" id="jogLeft"><i class="fas fa-chevron-left"></i></button>
+                    <button class="control-btn" id="stopBtn" style="color: var(--error);"><i class="fas fa-stop"></i></button>
+                    <button class="control-btn" id="jogRight"><i class="fas fa-chevron-right"></i></button>
+                </div>
+
+                <div class="mt-2 text-center status-label">
+                    Position: <span id="currentPosition" style="color: var(--primary); font-weight: bold;">0°</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title"><i class="fas fa-ruler-combined"></i> Calibration</div>
+                </div>
+
+                <div class="form-group">
+                    <label>Laser Threshold: <span id="thresholdValue" style="color: var(--primary);">200</span></label>
+                    <input type="range" id="laserThreshold" min="0" max="255" value="200">
+                </div>
+
+                <div class="flex gap-1 mb-2">
+                    <div class="input-with-unit flex-1">
+                        <input type="number" id="baselineDistance" class="form-control" value="60">
+                        <span class="unit">mm</span>
+                    </div>
+                    <div class="input-with-unit flex-1">
+                        <input type="number" id="focalLength" class="form-control" value="1000">
+                        <span class="unit">px</span>
+                    </div>
+                </div>
+
+                <div class="flex gap-1 mb-2">
+                    <button class="btn btn-secondary flex-1" id="saveSettingsBtn">Save</button>
+                    <button class="btn btn-warning flex-1" id="calibrateBtn">Calibrate</button>
+                </div>
+
+                <div style="display:none;">
+                    <input type="number" id="testAngle" value="90">
+                    <input type="number" id="actualAngle" value="90">
+                </div>
+                <button class="btn btn-secondary w-full" onclick="calibrateSteps()" style="font-size: 0.75rem;"> Step Calib</button>
+
+                <div class="mt-2" style="border-top: 1px solid var(--border); padding-top: 0.5rem; display: flex; flex-direction: column; flex: 1;">
+                    <div class="status-label flex justify-between">
+                        <span>Recent Scans</span>
+                        <i class="fas fa-sync-alt" style="cursor: pointer;" onclick="loadScanHistory()"></i>
+                    </div>
+                    <div id="scanHistoryList" class="scan-history">
+                        <div class="empty-state" style="font-size: 0.7rem; text-align: center; color: var(--text-muted);">No scans</div>
+                    </div>
+                </div>
+                
+                <div id="downloadSection" class="download-section" style="display: none; margin-top: 0.5rem;">
+                    <div class="download-header"><i class="fas fa-check"></i> Done</div>
+                    <p id="filenameDisplay" class="download-info" style="display:none;"></p>
+                    <a id="downloadLink" class="btn btn-success btn-small w-full">Download</a>
+                </div>
+            </div>
+
+        </div> </div> <div id="customModal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-icon" id="modalIcon"><i class="fas fa-info-circle"></i></div>
+            <h3 id="modalTitle">Notification</h3>
+            <p id="modalMessage">Message goes here...</p>
+            <div class="modal-actions">
+                <button id="modalCancelBtn" class="modal-btn modal-btn-secondary" style="display: none;" onclick="closeModal()">Cancel</button>
+                <button id="modalOkBtn" class="modal-btn" onclick="closeModal()">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.5.0/socket.io.min.js"></script>
+    <script>
+        window.CONFIG = {
+            raspiUrl: ""
+        };
+    </script>
+    <script src="{{ url_for('static', filename='js/visualizer.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+    <script>
+        // Update Threshold Display
+        function updateThresholdDisplay() {
+            const slider = document.getElementById('laserThreshold');
+            const val = document.getElementById('thresholdValue');
+            if(slider && val) val.textContent = slider.value;
+        }
+
+        // Bridge for PointCloud count
+        function updatePointCloudCount(count) {
+            const el = document.getElementById('pointCloudCount');
+            if (el) el.textContent = `Points: ${count.toLocaleString()}`;
+        }
+
+        // --- Functions that main.js expects to be global ---
+        // (Copying your previous inline logic to ensure it works with the new layout)
+        
+        function calibrateSteps() {
+            const testAngle = parseFloat(document.getElementById('testAngle').value) || 90;
+            const actualAngle = parseFloat(document.getElementById('actualAngle').value) || 90;
+            
+            // Using the showConfirm from main.js
+            if(window.showConfirm) {
+                window.showConfirm(
+                    'Step Calibration',
+                    `Run step calibration?\nAssuming Test: ${testAngle}°, Actual: ${actualAngle}°`,
+                    function() {
+                        fetch('/api/calibrate/steps', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ test_angle: testAngle, actual_angle: actualAngle })
+                        })
+                        .then(r => r.json())
+                        .then(d => {
+                            if(d.success) window.location.reload();
+                            else window.showModal('Error', d.error, 'error');
+                        });
+                    }
+                );
+            }
+        }
+
+        // Initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            updateThresholdDisplay();
+            
+            // Link Visualizer Count
+            if (window.pointCloudVisualizer) {
+                const originalUpdate = window.pointCloudVisualizer.updatePointCloud;
+                window.pointCloudVisualizer.updatePointCloud = function(points) {
+                    originalUpdate.call(this, points);
+                    updatePointCloudCount(points.length);
+                };
+            }
+
+            // Default Preset Active State
+            const presets = document.querySelectorAll('.preset-btn');
+            presets.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    presets.forEach(b => b.classList.remove('active-preset'));
+                    this.classList.add('active-preset');
+                });
+            });
+        });
+    </script>
 </body>
-
 </html>
